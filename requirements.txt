@@ -1,0 +1,8 @@
+google-genai>=0.3.0
+yfinance>=0.2.40
+pycoingecko>=3.1.0
+rich>=13.7.0
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+pytest>=8.0.0
+streamlit>=1.30.0
